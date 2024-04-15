@@ -1,4 +1,4 @@
-# $KIB^3$ Moodle Plugin: Slide Finder #
+# $KIB^3$ Moodle Plugin: Book Search #
 
 
 The plugin was developed to provide a search field for text search in Moodle books with image-based slides. The plugin requires that a PDF of (almost) the same name is present in the same course section. The pages of the PDF need to correspond 1-1 to the pages in the book. Names of book and PDF need to be identical, except for text specified in brackets inside their names.
@@ -10,7 +10,7 @@ The plugin searches all PDFs for the text and then displays the search results a
 
 ## Prepare data for search as a teacher
 
-In order for books and PDF files to be searchable via the slidefinder, a few requirements must be met. The PDF and the book must be in the same section and the name must not differ except for text within () or [].
+In order for books and PDF files to be searchable via the booksearch, a few requirements must be met. The PDF and the book must be in the same section and the name must not differ except for text within () or [].
 
 ![ENSection](https://user-images.githubusercontent.com/29026528/207662215-8f39e383-b249-48e0-8db4-b68e1a2d1e7c.png)
 
@@ -24,7 +24,7 @@ Next, open the "block drawer" by clicking on the marked button.
 
 ![ENBlockDrawer](https://user-images.githubusercontent.com/29026528/207662421-dc3d0679-6981-4141-bcce-a67ebd4fa406.png)
 
-In the block drawer, click on "Add a block" and select "Slide Finder".
+In the block drawer, click on "Add a block" and select "Book Search".
 
 ![ENNewBlock](https://user-images.githubusercontent.com/29026528/207662488-05f776b2-2c77-44a0-910b-cfc9e71998e2.png)
 
