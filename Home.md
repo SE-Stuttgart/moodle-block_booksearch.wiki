@@ -18,34 +18,32 @@ In order for books and PDF files to be searchable via the booksearch, a few requ
 ### Add a block
 First activate the "Edit mode", the switch is located in the course view as well as on your dashboard, top right.
 
-![ENEditMode](https://user-images.githubusercontent.com/29026528/207662351-020e9c98-cc6a-43b7-8712-e8496d2cfff4.png)
+<img width="2548" alt="10" src="https://github.com/SE-Stuttgart/moodle-block_booksearch/assets/29026528/30d60428-cc4a-4f37-8587-d2bdf007c522">
 
-Next, open the "block drawer" by clicking on the marked button.
+Next, open the "block drawer" by clicking on the marked button. Then, from the "block drawer" select "Booksearch".
 
-![ENBlockDrawer](https://user-images.githubusercontent.com/29026528/207662421-dc3d0679-6981-4141-bcce-a67ebd4fa406.png)
 
-In the block drawer, click on "Add a block" and select "Book Search".
-
-![ENNewBlock](https://user-images.githubusercontent.com/29026528/207662488-05f776b2-2c77-44a0-910b-cfc9e71998e2.png)
+<img width="2539" alt="11" src="https://github.com/SE-Stuttgart/moodle-block_booksearch/assets/29026528/f116c354-3227-4477-b0b0-fef7c34bb782">
 
 You can now exit "Edit mode" again.
 
 ### Use block
 To use the block, open the "block drawer" in the course view or your dashboard. In the course view you can use the search function immediately, in the dashboard you first have to select a course you want to search via a dropdown menu.
 
-![ENBlockCourse](https://user-images.githubusercontent.com/29026528/207662552-e89cee65-6f50-4ca8-88c5-d6f3b3281fcc.png)
-![ENBlockDashboardRaw](https://user-images.githubusercontent.com/29026528/207662707-b52df99d-0431-4f32-9597-e30b980e4331.png)
-![ENBlockDashboardCourse](https://user-images.githubusercontent.com/29026528/207662760-f52ae9cf-f548-4fea-bd14-74cd9940fe2c.png)
+
+<img width="496" alt="12" src="https://github.com/SE-Stuttgart/moodle-block_booksearch/assets/29026528/4fba4a38-d82d-4227-a74b-912b32b5e182">
 
 Now you can get started and enter any terms in the search field. The result is displayed immediately and updates automatically. Results contain the name of the book/pdf, a link to the chapter and a small excerpt from the passage found.
 
-![ENBlockSearch](https://user-images.githubusercontent.com/29026528/207662990-63f777e4-7e42-443e-b40e-bc4aa7519c59.png)
+<img width="502" alt="13" src="https://github.com/SE-Stuttgart/moodle-block_booksearch/assets/29026528/3863a7ad-79ee-415c-9edd-474d74babc37">
+
 
 ## Using data via web service
 ### Configuring the web service
 To configure the web service, follow the instructions under *Site administration* > *Server* > *Web services* > *Overview*.
 
-![ENWebService](https://user-images.githubusercontent.com/29026528/207663078-8d301564-94c7-43ba-8188-62c8f354fcd7.png)
+
+<img width="503" alt="14" src="https://github.com/SE-Stuttgart/moodle-block_booksearch/assets/29026528/2acd8e2a-dc3e-4bfa-8821-d8a69ba7bfd5">
 
 ### Using the web service
 A request to the web service is made by a GET request to the following URL:
